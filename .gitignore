@@ -1,0 +1,13 @@
+# Ignore the heavy FFmpeg executable
+ffmpeg.exe
+ffmpeg
+
+# Ignore video folders (the server will create them)
+uploads/
+processed/
+
+# Ignore Python system files
+__pycache__/
+*.pyc
+venv/
+.env
